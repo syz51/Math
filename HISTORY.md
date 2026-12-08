@@ -4,6 +4,7 @@ Chronological log of canonical paper releases, revisions, and archival splits in
 
 ## 2026-12-08
 
+- **Patched `v1.1.1` — [`hardy-h6-backward-shift-norm`](https://github.com/syz51/hardy-h6-backward-shift-norm):** Removed the un-cited H⁴–H∞ Riesz–Thorin baseline to match Palomar [`PALOMAR-2026-12-06-000042`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000042&version=1) (`dc75552`), preserving Ferguson's `2^(2/3)` baseline and bit-identical Lean 4 proofs (Concept DOI [`10.5281/zenodo.24857837`](https://doi.org/10.5281/zenodo.24857837), Version DOI [`10.5281/zenodo.24978286`](https://doi.org/10.5281/zenodo.24978286)).
 - **Index created (`syz51/Math`):** Launched the canonical router repository with [`README.md`](README.md), [`publications.bib`](publications.bib), [`catalog.json`](catalog.json), and [`CITATION.cff`](CITATION.cff).
 - **Published `v1.0.0` — [`hardgap-gonek-hejhal-barrier1`](https://github.com/syz51/hardgap-gonek-hejhal-barrier1):** *Hard-Gap Gonek–Hejhal Negative Moments and RH-Only Closure of Uncorrelated Block-Phase Pair-Correlation Models* (Concept DOI [`10.5281/zenodo.24965521`](https://doi.org/10.5281/zenodo.24965521), Lean `v4.36.0`, 366 Lean files, 5-kernel CI 12/12 passing).
 - **Split archival matrix compendium (`matrix-multinomial-majorization-ncsos`, [`10.5281/zenodo.24864983`](https://doi.org/10.5281/zenodo.24864983)) into three focused single-venue papers** (archival Zenodo record preserved in place with DataCite `isSourceOf` links):
