@@ -37,7 +37,7 @@
       "kernels": 5,
       "audit_doc": "https://github.com/syz51/rh-critical-khalf-micro-window-mvt/blob/main/lean/DEPARTURES.md",
       "headline_lean": "https://github.com/syz51/rh-critical-khalf-micro-window-mvt/blob/main/lean/Headline.lean",
-      "palomar_id": null
+      "palomar_id": "PALOMAR-2026-12-09-000044"
     },
     {
       "slug": "hardgap-gonek-hejhal-barrier1",
