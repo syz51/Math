@@ -4,6 +4,7 @@ Chronological log of canonical paper releases, revisions, and archival splits in
 
 ## 2026-12-09
 
+- **Patched `v1.0.1` — [`rh-critical-khalf-micro-window-mvt`](https://github.com/syz51/rh-critical-khalf-micro-window-mvt):** Added concurrent-work citation and remark crediting Luo–Zhang–Song et al. (`Visio-Vanitas/neg-moments-grh`, Dec 2026) on the continuous $k = 1/2$ estimate (plus Concept DOI in manuscript; bit-identical Lean 4 proofs, 5-kernel CI 10/10 passing, Concept DOI [`10.5281/zenodo.24990953`](https://doi.org/10.5281/zenodo.24990953), Version DOI [`10.5281/zenodo.24997006`](https://doi.org/10.5281/zenodo.24997006)).
 - **Published `v1.0.0` — [`rh-critical-khalf-micro-window-mvt`](https://github.com/syz51/rh-critical-khalf-micro-window-mvt):** *Critical k = 1/2 Negative Moments and Endpoint Large Deviations of ζ(s) Down to the Zero-Spacing Scale Under the Riemann Hypothesis* (Concept DOI [`10.5281/zenodo.24990953`](https://doi.org/10.5281/zenodo.24990953), Version DOI [`10.5281/zenodo.24990954`](https://doi.org/10.5281/zenodo.24990954), Lean `v4.36.0`, 276 Lean files, 5-kernel CI 10/10 passing).
 
 ## 2026-12-08
