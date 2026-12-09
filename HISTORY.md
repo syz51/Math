@@ -2,6 +2,10 @@
 
 Chronological log of canonical paper releases, revisions, and archival splits indexed in [`syz51/Math`](https://github.com/syz51/Math).
 
+## 2026-12-09
+
+- **Published `v1.0.0` — [`rh-critical-khalf-micro-window-mvt`](https://github.com/syz51/rh-critical-khalf-micro-window-mvt):** *Critical k = 1/2 Negative Moments and Endpoint Large Deviations of ζ(s) Down to the Zero-Spacing Scale Under the Riemann Hypothesis* (Concept DOI [`10.5281/zenodo.24990953`](https://doi.org/10.5281/zenodo.24990953), Version DOI [`10.5281/zenodo.24990954`](https://doi.org/10.5281/zenodo.24990954), Lean `v4.36.0`, 276 Lean files, 5-kernel CI 10/10 passing).
+
 ## 2026-12-08
 
 - **Patched `v1.1.1` — [`hardy-h6-backward-shift-norm`](https://github.com/syz51/hardy-h6-backward-shift-norm):** Removed the un-cited H⁴–H∞ Riesz–Thorin baseline to match Palomar [`PALOMAR-2026-12-06-000042`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000042&version=1) (`dc75552`), preserving Ferguson's `2^(2/3)` baseline and bit-identical Lean 4 proofs (Concept DOI [`10.5281/zenodo.24857837`](https://doi.org/10.5281/zenodo.24857837), Version DOI [`10.5281/zenodo.24978286`](https://doi.org/10.5281/zenodo.24978286)).
