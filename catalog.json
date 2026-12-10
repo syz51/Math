@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "author": {
     "name": "Yizhe Sun",
     "email": "syzroy@gmail.com",
@@ -9,14 +9,14 @@
   "canonical_papers": [
     {
       "slug": "rh-m2-multiscale-bulk-tail2-b2-collapse",
-      "title": "Multi-Scale Bulk Gonek–Hejhal Bounds, Optimal-λ Tail Compression, Whitney-Jump Scaling, and Sub-Polynomial B₂ Collapse Under the Riemann Hypothesis",
+      "title": "Optimal-λ B₂(C₀) O(T) Closure, Peeled Shells, Shaved (log C₁)⁴ Harper Bounds, and Tail-1 Obstructions for Gonek–Hejhal Negative Moments Under the Riemann Hypothesis",
       "field": "Analytic Number Theory & the Riemann Zeta Function",
-      "version": "1.0.1",
-      "date": "2026-12-09",
+      "version": "2.0.0",
+      "date": "2026-12-10",
       "repo": "https://github.com/syz51/rh-m2-multiscale-bulk-tail2-b2-collapse",
       "pdf": "https://github.com/syz51/rh-m2-multiscale-bulk-tail2-b2-collapse/blob/main/paper/rh-m2-multiscale-bulk-tail2-b2-collapse.pdf",
       "concept_doi": "10.5281/zenodo.24996920",
-      "latest_version_doi": "10.5281/zenodo.25009736",
+      "latest_version_doi": "10.5281/zenodo.25033198",
       "lean_toolchain": "leanprover/lean4:v4.36.0",
       "kernels": 5,
       "audit_doc": "https://github.com/syz51/rh-m2-multiscale-bulk-tail2-b2-collapse/blob/main/lean/DEPARTURES.md",
