@@ -53,7 +53,7 @@
       "kernels": 5,
       "audit_doc": "https://github.com/syz51/hardgap-gonek-hejhal-barrier1/blob/main/lean/DEPARTURES.md",
       "headline_lean": "https://github.com/syz51/hardgap-gonek-hejhal-barrier1/blob/main/lean/Headline.lean",
-      "palomar_id": null
+      "palomar_id": "PALOMAR-2026-12-10-000026"
     },
     {
       "slug": "zeta-distinct-zeros-schur-horn",
