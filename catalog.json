@@ -1,12 +1,28 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "author": {
     "name": "Yizhe Sun",
     "email": "syzroy@gmail.com",
     "orcid": "0009-0005-6505-5461"
   },
   "canonical_papers": [
+    {
+      "slug": "rh-omniscient-block-phase-ballot-bessel",
+      "title": "Maximum Coherence Length of Piecewise-Rigid Half-Integer Zeta Zero Lattices: Breaking the Positive-Moment and Branching-Random-Walk Walls via Ballot–Bessel Decomposition",
+      "field": "Analytic Number Theory & the Riemann Zeta Function",
+      "version": "1.0.0",
+      "date": "2026-12-11",
+      "repo": "https://github.com/syz51/rh-omniscient-block-phase-ballot-bessel",
+      "pdf": "https://github.com/syz51/rh-omniscient-block-phase-ballot-bessel/blob/main/paper/rh-omniscient-block-phase-ballot-bessel.pdf",
+      "concept_doi": "10.5281/zenodo.25076608",
+      "latest_version_doi": "10.5281/zenodo.25076609",
+      "lean_toolchain": "leanprover/lean4:v4.36.0",
+      "kernels": 5,
+      "audit_doc": "https://github.com/syz51/rh-omniscient-block-phase-ballot-bessel/blob/main/lean/DEPARTURES.md",
+      "headline_lean": "https://github.com/syz51/rh-omniscient-block-phase-ballot-bessel/blob/main/lean/Headline.lean",
+      "palomar_id": null
+    },
     {
       "slug": "rh-m2-multiscale-bulk-tail2-b2-collapse",
       "title": "Optimal-λ B₂(C₀) O(T) Closure, Peeled Shells, Shaved (log C₁)⁴ Harper Bounds, and Sharpness Examples for Gonek–Hejhal Negative Moments Under the Riemann Hypothesis",
