@@ -8,6 +8,22 @@
   },
   "canonical_papers": [
     {
+      "slug": "rh-zero-hardgap-alternative-hypothesis",
+      "title": "Refutation of Rigid Alternative-Hypothesis Zero Lattices and Smooth-Drift Shell Closures Under the Riemann Hypothesis",
+      "field": "Analytic Number Theory & the Riemann Zeta Function",
+      "version": "1.0.0",
+      "date": "2026-12-11",
+      "repo": "https://github.com/syz51/rh-zero-hardgap-alternative-hypothesis",
+      "pdf": "https://github.com/syz51/rh-zero-hardgap-alternative-hypothesis/blob/main/paper/rh-zero-hardgap-alternative-hypothesis.pdf",
+      "concept_doi": "10.5281/zenodo.25079658",
+      "latest_version_doi": "10.5281/zenodo.25079659",
+      "lean_toolchain": "leanprover/lean4:v4.36.0",
+      "kernels": 5,
+      "audit_doc": "https://github.com/syz51/rh-zero-hardgap-alternative-hypothesis/blob/main/lean/DEPARTURES.md",
+      "headline_lean": "https://github.com/syz51/rh-zero-hardgap-alternative-hypothesis/blob/main/lean/Headline.lean",
+      "palomar_id": null
+    },
+    {
       "slug": "rh-omniscient-block-phase-ballot-bessel",
       "title": "Maximum Coherence Length of Piecewise-Rigid Half-Integer Zeta Zero Lattices: Breaking the Positive-Moment and Branching-Random-Walk Walls via Ballot–Bessel Decomposition",
       "field": "Analytic Number Theory & the Riemann Zeta Function",
